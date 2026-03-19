@@ -1,0 +1,227 @@
+*{
+   margin: 0;
+   padding: 0;
+
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../../html.cs.js/image/tree.jpg);
+    background-size: cover;
+    background-position: center;
+}  
+.navbar{}
+
+.icon{
+   width:200px;
+   float: left;
+   height:70px;
+}
+.logo{
+   color: #ff7200;
+   font-size: 35px;
+   font-family:arial;
+   padding-left: 20px;
+   padding-top: 10px;
+}
+.menu{
+   float: left;
+}
+   /* extra */
+ul {
+   float: left;
+   display: flex;
+   justify-content:center;
+  align-items: center;
+}
+ul li{
+ list-style: none;
+margin-left:100px;
+margin-top: 27px;
+  cursor: pointer;
+}
+ul li a {
+   text-decoration: none;
+    color: white;
+   font-family: Arial;
+   font-size: 25px;
+   transition:  0.1 ease-out;
+     cursor: pointer;
+}
+ul li a:hover{
+   color: #ff7200;
+}
+.search{
+width:3000px;
+right: 50;
+
+  cursor: pointer; 
+   top: 50px;
+}
+.srch {
+    width:200px;
+   background:transparent;
+   height: 40px;
+   border-bottom-left-radius: 5px;
+   border: 2px solid  #ff7200;
+   font-family: Arial;
+  font-size:17px;
+  color: white;
+  padding-left: 10px;
+  padding-bottom:1px ;
+  border-right: none;
+  cursor: pointer;
+  margin-right: -4px;
+  margin-top: 27px;
+  margin-left:200px ;
+
+}
+
+.btn{
+   width:100px ;
+   height: 40px;
+   background-color: #ff7200;
+  border-bottom-right-radius: 5px;
+  margin-top: 27px;
+ border: 2px solid  #ff7200;
+   cursor: pointer;
+  
+}
+.btn a{
+   text-decoration: none;
+}
+.btn:hover{
+ background-color: white;
+}
+
+.btn:focus{
+outline:none
+}
+
+.srch:focus{
+outline:none
+}
+
+.content{
+   width: 1350px;
+   height: auto;
+   margin: auto;
+   color: white;
+   margin-left: 20px;
+   cursor: pointer;
+   margin-top: 100px;
+}
+.content .par{
+   padding-left: 20px;
+  padding-bottom: 10px;
+   font-family: Arial;
+   letter-spacing:1.5px;
+   line-height :30px; 
+   
+}
+.content h1{
+   font-family: 'Times New Roman';
+   font-size: 50px;
+   padding-left: 20px;
+   letter-spacing: 2px;
+}
+
+ .content .cn{
+   width: 160px;
+   height: 40px;
+   background-color: #ff7200 ;
+   border: none;
+border-radius: 5px;
+margin-left: 20px;
+margin-top: 20px;
+ }
+
+span{
+   color:#ff7200 ;
+}
+ /* a */
+.content .cn a{
+   font-size: larger;
+   text-decoration: none;
+   color: black;
+}
+.cn:hover{
+ background-color:white;
+}
+/* after study linear-garden */
+.form{
+   background:linear-gradient(rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%) ;
+
+   width:250px;
+   height: 380px;
+   position: absolute;
+   top: 250px;
+left: 1250px;
+padding: 25px;
+border-radius: 25px;
+}
+.form h2{
+   width: 220px;
+   height: 35px;
+   background-color: white;
+   color: #ff7200;
+   text-align: center;
+   border-radius: 8px;
+   padding-top:10px;
+}
+
+.form input{
+   background: transparent;
+   border: 1px bottom ;
+   border-bottom :1px solid #ff7200;
+   border-left: none;
+   border-right: none;
+   border-top:none ;
+   font-family: Arial;
+   color: white;
+   padding-left: 10px;
+   padding-top: 30px;
+}
+::placeholder{
+   color: white;
+   font-family: Arial;
+}
+.btnn  {
+  width: 240px;
+  height: 40px;
+background-color: #ff7200;
+border-radius: 15px;
+margin-top: 15px;
+cursor: pointer;
+}
+.btnn a{
+   color: black;
+   font-family: Arial;
+   text-decoration: none;
+   font-size: larger;
+}
+.btnn:hover{
+   background-color: white;
+}
+.lim{
+   text-align: center;
+   padding-top:10px ;
+   font-size: larger;
+   font-family: Arial;
+   color: white;
+   margin-top: 15px;
+}
+.lim a{
+   text-decoration: none;
+   color: #ff7200;
+}
+.lim1{
+    text-align: center;
+   padding-top:10px ;
+   font-size: larger;
+   color: white;
+   margin-top: 15px;
+}
+
+/* after study (script)'  to logo social media*/
+
